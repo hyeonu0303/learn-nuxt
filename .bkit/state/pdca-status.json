@@ -1,0 +1,155 @@
+{
+  "version": "3.0",
+  "lastUpdated": "2026-06-29T07:59:39.433Z",
+  "activeFeatures": [
+    ".nuxt",
+    "course",
+    "nuxt-pr",
+    "composables",
+    "admin"
+  ],
+  "primaryFeature": ".nuxt",
+  "features": {
+    ".nuxt": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-27T07:00:03.641Z",
+        "lastUpdated": "2026-06-27T07:00:03.642Z"
+      },
+      "lastFile": "/Users/hyeonwoo/Code/nuxt-pr/.nuxt/eslint-typegen.d.ts"
+    },
+    "course": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-27T10:44:23.763Z",
+        "lastUpdated": "2026-06-27T10:44:23.763Z"
+      },
+      "lastFile": "/Users/hyeonwoo/Code/nuxt-pr/app/pages/course/[courseSlug].vue"
+    },
+    "nuxt-pr": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-29T01:06:04.365Z",
+        "lastUpdated": "2026-06-29T02:30:16.556Z"
+      },
+      "lastFile": "/Users/hyeonwoo/Code/nuxt-pr/app/app.vue"
+    },
+    "composables": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-29T01:36:18.403Z",
+        "lastUpdated": "2026-06-29T01:36:46.582Z"
+      },
+      "lastFile": "/Users/hyeonwoo/Code/nuxt-pr/app/composables/useCourses.ts"
+    },
+    "admin": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-29T07:59:39.432Z",
+        "lastUpdated": "2026-06-29T07:59:39.433Z"
+      },
+      "lastFile": "/Users/hyeonwoo/Code/nuxt-pr/app/pages/admin/dynamic-layout.vue"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-06-27T05:27:39.025Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-06-29T07:59:39.433Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-06-27T07:00:03.642Z",
+      "feature": ".nuxt",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-27T10:44:23.764Z",
+      "feature": "course",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T01:06:04.367Z",
+      "feature": "nuxt-pr",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T01:36:18.408Z",
+      "feature": "composables",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T01:36:39.026Z",
+      "feature": "composables",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T01:36:46.583Z",
+      "feature": "composables",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T02:30:16.558Z",
+      "feature": "nuxt-pr",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-29T07:59:39.433Z",
+      "feature": "admin",
+      "phase": "do",
+      "action": "updated"
+    }
+  ],
+  "stateMachine": {
+    "defaultWorkflow": "default",
+    "activeWorkflows": {},
+    "totalTransitions": 0
+  },
+  "automation": {
+    "globalLevel": 2,
+    "trustScore": 40,
+    "pendingApprovals": 0,
+    "lastGateResult": null
+  },
+  "team": {
+    "enabled": true,
+    "stateFile": ".bkit/runtime/agent-state.json",
+    "eventsFile": ".bkit/runtime/agent-events.jsonl"
+  }
+}

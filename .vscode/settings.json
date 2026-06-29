@@ -1,0 +1,15 @@
+{
+  // 저장할 때 ESLint가 자동으로 고칠 수 있는 것들 수정
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  // VS Code 에디터 탭 크기 2칸
+  "editor.tabSize": 2,
+  // 포맷터를 Prettier로 지정
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // 저장할 때 Prettier로 자동 포맷
+  "editor.formatOnSave": true,
+  "[vue]": {
+    "editor.defaultFormatter": "Vue.volar"
+  },
+}

@@ -11,6 +11,7 @@
 <script lang="ts">
 
 console.log("prefetching-v2")
+export default {}
 </script>
 
 <script setup lang="ts"></script>
